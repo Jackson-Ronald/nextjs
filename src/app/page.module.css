@@ -1,0 +1,132 @@
+.page {
+  overflow: hidden;
+  --gray-rgb: 0, 0, 0;
+  --gray-alpha-200: rgba(var(--gray-rgb), 0.08);
+  --gray-alpha-100: rgba(var(--gray-rgb), 0.05);
+
+ background-color:whitesmoke;
+
+
+
+  align-items: center;
+  justify-items: center;
+  min-height: 100vh;
+  padding: 80px;
+  gap: 64px;
+  font-family: var(--font-geist-sans);
+}
+
+
+
+.hero{
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ flex-wrap: wrap;
+  min-height: 100vh;
+  width: 90vw;
+}
+.img{background-color: rgb(49, 15, 15);
+border-radius: 50%;
+flex-shrink: 1;
+}
+.btnv{ color:#f2f2f2;
+  background-color: #1a1a1a;
+  height: 4rem;
+  padding: 1em;
+margin-top: 50px;}
+.ac{display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;}
+.cards{
+  display: flex;
+justify-content: center;
+align-items: center;
+
+position: relative;
+}
+.ts{width: 100vw;
+align-items: center;
+justify-content: center;}
+
+.card{
+  
+  gap:4em;
+
+  border-radius: 2px;
+  width: 6em;
+  height: 5em;
+ 
+  align-items: center;
+ box-shadow:  1px 1px 1px 1px black;
+margin-right: 50px;
+}
+  .item{display: flex;
+  flex-direction: column;}
+
+
+  .about_infor{
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .img_div{flex: 1;
+  align-content: space-around;}
+  .img_about{
+    
+  background-color:rgb(59, 5, 1);
+  background-size: 50%;
+  background-position: center;
+  border-radius: 2rem;
+  height: 400px;
+  }
+  .about_container{
+    color: gray;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 90vw;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    margin-top: auto;
+    animation:  appear both;
+    animation-timeline:view(40%  cover 100vh);
+    
+  }
+  @keyframes appear {
+    from{
+      opacity: 0;
+      transform: translateY(-100px);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0px);
+    }
+    
+  }
+  .abtitle{
+    font-weight: bold;
+    font-size: 23px;
+  }
+  .skillssection{
+    
+   text-align: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+   min-height: 100vh;
+
+  }
+  .skilltitle{
+    text-align: center;
+    font-weight: bold;
+    
+  }
+  .desc{text-align: center;}
+  

@@ -1,0 +1,27 @@
+.scroll{
+
+    display: flex;
+    flex-wrap: nowrap;
+ width: 800px;
+   white-space: none;
+  overflow-x: auto;
+    overflow-y: hidden;
+column-gap: 1rem;
+    
+}
+.test{
+     flex: 0 0 auto;
+   width: 400px;
+   background-color: white;
+   
+   padding: 20px;
+}
+.client{
+    border-radius: 50%;
+}
+
+.scroll {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

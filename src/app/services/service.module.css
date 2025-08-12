@@ -1,0 +1,23 @@
+.service{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4rem;
+    margin-top: 150px;
+gap: 4rem;
+flex-wrap: wrap;
+
+}
+.item{
+    
+    background-color: white;
+box-shadow: 0px 1px 1px 1px rgba(95, 81, 81, 0.507);
+    width: 300px;
+    height: 300px;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+.serv{align-self: center;}

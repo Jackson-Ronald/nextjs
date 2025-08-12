@@ -1,0 +1,30 @@
+.datacontainer{display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;}
+.data{ 
+    padding: 50px;
+    flex-grow: 1;
+    border-radius: 0.5em;
+    border: none;
+margin: 1rem;
+background-color: white;
+padding: 2rem;
+    box-shadow:  0 0 0  1px rgb(116, 113, 113);
+}
+.info{flex: 1;
+    margin: auto auto;
+gap: 50px;}
+.desc{
+    align-items: center;
+    text-align: justify;
+    color: gray;
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.btn{color:#f2f2f2;
+  background-color: #1a1a1a;
+  height: 4rem;
+  padding: 1em;
+margin-top: 50px;
+border-radius: 1rem;}
